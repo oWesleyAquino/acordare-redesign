@@ -28,6 +28,6 @@ export const categories = [
  {name:'Sala de estar',image:ASSETS.hero,slug:'sala-de-estar',desc:'O lugar de estar junto.'},
  {name:'Dormitórios',image:ASSETS.bedroom,slug:'dormitorios',desc:'Seu espaço de descanso.'},
  {name:'Sala de jantar',image:ASSETS.dining,slug:'sala-de-jantar',desc:'Encontros que ficam.'},
- {name:'Área externa',image:ASSETS.outdoor,slug:'area-externa',desc:'Viver também é lá fora.'},
- {name:'Corporativo',image:ASSETS.office,slug:'corporativo',desc:'Ambientes para criar.'}
+ {name:'Área externa',image:'',slug:'area-externa',desc:'Viver também é lá fora.'},
+ {name:'Corporativo',image:'',slug:'corporativo',desc:'Ambientes para criar.'}
 ];

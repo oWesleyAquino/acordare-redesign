@@ -32,8 +32,8 @@ export function Gallery() {
       className={filter === label ? 'chosen' : ''}>{label}</button>)}
   </div><p className="sr-only" role="status">{filtered.length} {filtered.length === 1 ? 'ambiente encontrado' : 'ambientes encontrados'}</p>
     <div className="gallery-grid">{filtered.map((category, index) => <Link href="/#lojas"
-      className={`gallery-card gallery-${index}`} id={category.slug} key={category.slug}>
-      <div className="gallery-img"><ResponsivePhoto src={category.image} sizes="(max-width: 760px) 100vw, 50vw" /></div>
+      className={`gallery-card gallery-${index}${category.image ? '' : ' is-pending'}`} id={category.slug} key={category.slug}>
+      <div className="gallery-img">{category.image ? <ResponsivePhoto src={category.image} sizes="(max-width: 760px) 100vw, 50vw" /> : <span className="category-pending">Imagem em curadoria · sem representação fotográfica confirmada</span>}</div>
       <div className="gallery-bottom"><span><b>{category.name}</b><small>{category.desc}</small></span>
         <span className="round-arrow"><ArrowUpRight size={20} /></span></div>
     </Link>)}</div>
