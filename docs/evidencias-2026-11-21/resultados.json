@@ -1,0 +1,299 @@
+{
+  "date": "2026-11-21T12:02:59.181Z",
+  "tests": [
+    {
+      "name": "Rota /",
+      "passed": true
+    },
+    {
+      "name": "Sem overflow / 360",
+      "passed": true,
+      "detail": {
+        "width": 360,
+        "scroll": 360,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens / 360",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow / 390",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens / 390",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow / 768",
+      "passed": true,
+      "detail": {
+        "width": 768,
+        "scroll": 753,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens / 768",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow / 1024",
+      "passed": true,
+      "detail": {
+        "width": 1024,
+        "scroll": 1009,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens / 1024",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow / 1440",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1425,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens / 1440",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Rota /ambientes",
+      "passed": true
+    },
+    {
+      "name": "Sem overflow /ambientes 360",
+      "passed": true,
+      "detail": {
+        "width": 360,
+        "scroll": 360,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /ambientes 360",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /ambientes 390",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /ambientes 390",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /ambientes 768",
+      "passed": true,
+      "detail": {
+        "width": 768,
+        "scroll": 753,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /ambientes 768",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /ambientes 1024",
+      "passed": true,
+      "detail": {
+        "width": 1024,
+        "scroll": 1009,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /ambientes 1024",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /ambientes 1440",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1425,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /ambientes 1440",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Rota /nossa-historia",
+      "passed": true
+    },
+    {
+      "name": "Sem overflow /nossa-historia 360",
+      "passed": true,
+      "detail": {
+        "width": 360,
+        "scroll": 360,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /nossa-historia 360",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /nossa-historia 390",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /nossa-historia 390",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /nossa-historia 768",
+      "passed": true,
+      "detail": {
+        "width": 768,
+        "scroll": 753,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /nossa-historia 768",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /nossa-historia 1024",
+      "passed": true,
+      "detail": {
+        "width": 1024,
+        "scroll": 1009,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /nossa-historia 1024",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Sem overflow /nossa-historia 1440",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1425,
+        "images": [],
+        "font": "Manrope, Arial, sans-serif"
+      }
+    },
+    {
+      "name": "Imagens /nossa-historia 1440",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Galeria inicial 5 ambientes",
+      "passed": true
+    },
+    {
+      "name": "Filtro exibe um ambiente",
+      "passed": true
+    },
+    {
+      "name": "Menu abre",
+      "passed": true
+    },
+    {
+      "name": "Escape fecha e retorna foco",
+      "passed": true
+    },
+    {
+      "name": "Banner avança e mantém CTA",
+      "passed": true
+    },
+    {
+      "name": "Inspiração avança",
+      "passed": true
+    },
+    {
+      "name": "Mapa e busca presentes",
+      "passed": true
+    },
+    {
+      "name": "Busca lojas",
+      "passed": true
+    },
+    {
+      "name": "Detalhes da loja",
+      "passed": true
+    },
+    {
+      "name": "Motion responde ao scroll",
+      "passed": true
+    },
+    {
+      "name": "Movimento reduzido sem transformação",
+      "passed": true
+    },
+    {
+      "name": "Conteúdo sem JS/efeitos",
+      "passed": true
+    },
+    {
+      "name": "Sem exceções JS",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "failed": [
+    ""
+  ]
+}
