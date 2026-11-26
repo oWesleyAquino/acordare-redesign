@@ -6,3 +6,30 @@ out/
 !.env.example
 .DS_Store
 *.tsbuildinfo
+# Higiene de publicação do portfólio
+.vercel/
+.env*
+node_modules/
+.next/
+out/
+dist/
+test-results/
+playwright-report/
+**/perfil-chrome*/
+**/chrome-profile*/
+*.log
+*.tsbuildinfo
+
+# Higiene de publicação do portfólio
+.vercel/
+.env*
+node_modules/
+.next/
+out/
+dist/
+test-results/
+playwright-report/
+**/perfil-chrome*/
+**/chrome-profile*/
+*.log
+*.tsbuildinfo

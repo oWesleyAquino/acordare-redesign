@@ -1,6 +1,7 @@
 import './globals.css';
 import './spaces.css';
 import './immersion.css';
+import './creative.css';
 import Script from 'next/script';
 import 'leaflet/dist/leaflet.css';
 import {Header,Footer} from '@/components/site-shell';
